@@ -1,7 +1,11 @@
 <h1>Challenges</h1>
 
+<nav>this is a navbar</nav>
+
 <ul>
   <% @challenges.each do |challenge| %>
     <li><%= link_to challenge.name, challenge_path(challenge) %></li>
   <% end %>
 </ul>
+
+<footer>this is a footer</footer>
